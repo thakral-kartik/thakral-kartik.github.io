@@ -27,8 +27,8 @@ redirect_from:
 <li>Thesis: <em>Secure Genesis: Building Trusted Generative AI with Deepfake Defense, Privacy, and Unlearning.</em></li>
 <li>Supervisors: <a href="http://home.iitj.ac.in/~mvatsa/">Prof. Mayank Vatsa</a> and <a href="http://home.iitj.ac.in/~richa/">Prof. Richa Singh</a>.</li>
 <li>Examiners: <a href="https://scholar.google.co.in/citations?user=Q8cTLNMAAAAJ&hl=en&oi=ao">Prof. Chetan Arora</a> (IIT Delhi) and <a href="https://scholar.google.com/citations?user=wefAEM4AAAAJ&hl=en">Prof. Siwei Lyu</a> (University at Buffalo).</li>
-<li>Prime Minister's Research Fellow (PMRF).</li>
-<li>IUPRAI Best Doctoral Dissertation Award, ICVGIP 2026.</li>
+<li>Scholarship: Prime Minister's Research Fellow (PMRF).</li>
+<li>Award: IUPRAI Best Doctoral Dissertation Award, ICVGIP 2026.</li>
 <li>CGPA: 9.55/10.</li>
 </ul>
 </div>
