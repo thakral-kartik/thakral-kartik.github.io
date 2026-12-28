@@ -1,0 +1,45 @@
+/* Changes on top of the template, to match the reference site. */
+.page__content p,
+.page__content li { text-align: justify; }
+
+.pub { margin-bottom: 1.4em; }
+.pub p { margin: 0 0 0.2em; }
+.pub__title { font-weight: bold; }
+.pub__links a { margin-right: 0.8em; font-style: italic; }
+.stats { border-top: 1px solid var(--global-border-color); border-bottom: 1px solid var(--global-border-color); padding: 0.6em 0; }
+
+/* The footer sits after the content instead of staying fixed over it. */
+.page__footer { position: static; }
+
+/* Links without underlines, square photo with a thin border. */
+.page__content a, .page__footer a { text-decoration: none; }
+.page__content a:hover, .page__footer a:hover { text-decoration: underline; }
+.author__avatar img { border-radius: 0; border: 1px solid var(--global-border-color); }
+
+.hidden-links.hidden { display: none; }
+.author__urls.is-open { display: block; }
+
+/* No page fade-in: it could leave the page blank in background tabs. */
+.masthead, #main, .page__footer { animation: none; -webkit-animation: none; }
+
+.author__areas { color: var(--global-text-color-light); }
+
+/* Publications and experience */
+.pub__summary { margin: 0 0 0.2em; font-style: italic; }
+.pub__links { display: flex; flex-wrap: wrap; align-items: baseline; }
+.pub__links a { margin-right: 0.9em; }
+.pub__bib { display: inline; }
+.pub__bib summary { display: inline; cursor: pointer; font-style: italic; color: var(--global-link-color); }
+.pub__bib pre { margin: 0.5em 0 0; flex-basis: 100%; font-size: 0.7em; white-space: pre-wrap; text-align: left; }
+.entry { margin-bottom: 1.2em; }
+.entry__head { margin: 0 0 0.3em; }
+.entry__org { color: var(--global-text-color-light); }
+.entry__date { color: var(--global-text-color-light); float: right; font-style: italic; }
+.hits { display: inline-block; vertical-align: middle; margin-left: 0.6em; }
+
+.pub p { text-align: left; }
+.pub__links { margin: 0 0 1.2em; }
+
+/* Both addresses on one line in the sidebar */
+.author__urls .author__email { white-space: nowrap; }
+.author__urls .author__email a { display: inline; }

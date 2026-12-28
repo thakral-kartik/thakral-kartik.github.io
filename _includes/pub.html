@@ -1,0 +1,17 @@
+{%- assign p = include.pub -%}
+{%- assign ob = "{" -%}{%- assign cb = "}" -%}
+<div class="pub" id="{{ p.key }}">
+  <p class="pub__title">{{ p.title }}</p>
+  {% if include.summary and p.summary %}<p class="pub__summary">{{ p.summary }}</p>{% endif %}
+  <p>{{ p.authors | replace: "K. Thakral", "<strong>K. Thakral</strong>" | replace: "*", "<span title='Equal contribution'>*</span>" }}. <em>{{ p.venue }}</em>, {{ p.year }}.</p>
+  <div class="pub__links">
+    {%- for l in p.links -%}<a href="{{ l[1] }}">{{ l[0] }}</a>{%- endfor -%}
+    <details class="pub__bib"><summary>BibTeX</summary>
+<pre>@{% if p.type == "conference" %}inproceedings{% else %}article{% endif %}{{ ob }}{{ p.key }},
+  title  = {{ ob }}{{ p.title }}{{ cb }},
+  author = {{ ob }}{{ p.authors | remove: "*" | replace: ", ", " and " }}{{ cb }},
+  {% if p.type == "conference" %}booktitle{% else %}journal{% endif %} = {{ ob }}{{ p.venue }}{{ cb }},
+  year   = {{ ob }}{{ p.year }}{{ cb }}
+{{ cb }}</pre></details>
+  </div>
+</div>

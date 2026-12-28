@@ -1,0 +1,244 @@
+# One entry per paper. type: conference | journal | preprint. featured: true shows it under Selected.
+- type: conference
+  year: 2026
+  title: 'Genµ 2.0: A Multimodal Challenge for Biometric Identity and Visual Concept Unlearning'
+  authors: S. Pathak, M. Dosi, C. Chiranjeev, K. Thakral, T. Glaser, T. Hassner, M. Vatsa, R. Singh, I. Masi, D. Garcia-Olano
+  venue: European Conference on Computer Vision Workshops (ECCVw)
+  links:
+    Preprint: https://openreview.net/pdf?id=h99X4IEZfd
+    Project: https://iab-iitj.github.io/genmu2026/index.html
+    Code: https://github.com/IAB-IITJ/genmu2026
+  key: pathak2026gen
+- type: conference
+  year: 2025
+  title: Fine-Grained Erasure in Text-to-Image Diffusion-based Foundation Models
+  authors: K. Thakral, T. Glaser, T. Hassner, M. Vatsa, R. Singh
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  links:
+    Preprint: https://arxiv.org/abs/2503.19783
+    Project: https://www.iab-rubric.org/unlearning-fine-grained-erasure
+    Code: https://github.com/IAB-IITJ/FADE
+  summary: Removing a concept from a text-to-image model without harming closely related concepts.
+  featured: true
+  key: thakral2025finegrained
+- type: conference
+  year: 2025
+  title: 'ILLUSION: Unveiling Truth with a Comprehensive Multi-Modal, Multi-Lingual Deepfake Dataset'
+  authors: K. Thakral, R. Ranjan, A. Singh, A. Jain, M. Vatsa, R. Singh
+  venue: International Conference on Learning Representations (ICLR)
+  links:
+    Paper: https://openreview.net/forum?id=qnlG3zPQUy
+    Project: https://www.iab-rubric.org/illusion-database
+    Code: https://github.com/thakral-kartik/ILLUSION
+  summary: A large multi-modal, multi-lingual dataset for deepfake detection.
+  featured: true
+  key: thakral2025illusion
+- type: conference
+  year: 2025
+  title: 'Harmonizing Geometry and Uncertainty: Diffusion with Hyperspheres'
+  authors: M. Dosi, C. Chiranjeev, K. Thakral, M. Vatsa, R. Singh
+  venue: International Conference on Machine Learning (ICML)
+  links:
+    Paper: https://proceedings.mlr.press/v267/dosi25a.html
+    Preprint: https://arxiv.org/abs/2506.10576
+    Code: https://github.com/IAB-IITJ/Harmonizing-Geometry-and-Uncertainty-Diffusion-with-Hyperspheres
+  summary: Diffusion that uses directional noise on a hypersphere instead of Gaussian noise.
+  featured: true
+  key: dosi2025harmonizing
+- type: conference
+  year: 2025
+  title: 'Genµ: The Generative Machine Unlearning Challenge'
+  authors: K. Thakral, S. Pathak, T. Glaser, T. Hassner, D. Garcia-Olano, I. Masi, R. Singh, M. Vatsa
+  venue: IEEE/CVF International Conference on Computer Vision Workshops (ICCVw)
+  links:
+    Paper: https://openaccess.thecvf.com/content/ICCV2025W/U&ME/papers/Thakral_Genm_The_Generative_Machine_Unlearning_Challenge_ICCVW_2025_paper.pdf
+    Project: https://unlearning.iab-rubric.org/
+    Kaggle: https://www.kaggle.com/competitions/gen-challenge-u-me-workshop-iccv-25
+  summary: A benchmark and challenge for how well text-to-image models can forget a concept while keeping related ones.
+  featured: true
+  key: thakral2025gen
+- type: conference
+  year: 2025
+  title: 'LitMAS: A Lightweight and Generalized Multi-Modal Anti-Spoofing Framework for Biometric Security'
+  authors: N. Gorthi, K. Thakral, R. Ranjan, M. Vatsa, R. Singh
+  venue: Interspeech
+  links:
+    Paper: https://www.isca-archive.org/interspeech_2025/gorthi25_interspeech.html
+    Preprint: https://arxiv.org/abs/2506.06759
+    Code: https://github.com/IAB-IITJ/LitMAS
+  key: gorthi2025litmas
+- type: conference
+  year: 2024
+  title: 'ToonerGAN: Reinforcing GANs for Obfuscating Automated Facial Indexing'
+  authors: K. Thakral, S. Prasad, S. Aswani, M. Vatsa, R. Singh
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  links:
+    Paper: https://openaccess.thecvf.com/content/CVPR2024/html/Thakral_ToonerGAN_Reinforcing_GANs_for_Obfuscating_Automated_Facial_Indexing_CVPR_2024_paper.html
+    Project: https://iab-rubric.org/resources/biometric-datasets/face/toonset-dataset
+  summary: Using GANs to obfuscate faces against automated facial indexing.
+  key: thakral2024toonergan
+- type: conference
+  year: 2024
+  title: 'HyperSpaceX: Radial and Angular Exploration of HyperSpherical Dimensions'
+  authors: C. Chiranjeev, M. Dosi, K. Thakral, M. Vatsa, R. Singh
+  venue: European Conference on Computer Vision (ECCV)
+  links:
+    Paper: https://link.springer.com/chapter/10.1007/978-3-031-73223-2_1
+    Code: https://github.com/IAB-IITJ/HyperSpaceX
+  key: chiranjeev2024hyperspacex
+- type: conference
+  year: 2023
+  title: 'DF-Platter: Multi-Face Heterogeneous Deepfake Dataset'
+  authors: K. Narayan*, H. Agarwal*, K. Thakral*, S. Mittal, M. Vatsa, R. Singh
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  links:
+    Paper: https://openaccess.thecvf.com/content/CVPR2023/html/Narayan_DF-Platter_Multi-Face_Heterogeneous_Deepfake_Dataset_CVPR_2023_paper.html
+    Project: https://iab-rubric.org/df-platter-database
+  summary: A deepfake dataset with single- and multi-subject videos at low and high resolution, with faces of Indian ethnicity.
+  featured: true
+  key: narayan2023dfplatter
+- type: conference
+  year: 2023
+  title: Self-Supervised Continual Learning
+  authors: K. Thakral, S. Mittal, U. Uppal, B. Giddwani, M. Vatsa, R. Singh
+  venue: ICLR Tiny Papers
+  links:
+    Paper: https://openreview.net/pdf?id=udl9OobOxZu
+    Code: https://github.com/thakral-kartik/Self-Supervised-Continual-Learning
+  key: thakral2023selfsupervised
+- type: conference
+  year: 2023
+  title: 'PhygitalNet: Unified Face Presentation Attack Detection via One-Class Isolation Learning'
+  authors: K. Thakral, S. Mittal, M. Vatsa, R. Singh
+  venue: IEEE Conference on Automatic Face and Gesture Recognition (FG)
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/10042797
+  key: thakral2023phygitalnet
+- type: conference
+  year: 2023
+  title: Are Face Detection Models Biased?
+  authors: S. Mittal, K. Thakral, P. Majumdar, M. Vatsa, R. Singh
+  venue: IEEE Conference on Automatic Face and Gesture Recognition (FG)
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/10042564
+  key: mittal2023are
+- type: conference
+  year: 2022
+  title: 'DeePhy: On Deepfake Phylogeny'
+  authors: K. Narayan, H. Agarwal, K. Thakral, S. Mittal, M. Vatsa, R. Singh
+  venue: International Joint Conference on Biometrics (IJCB), Oral
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/10007968
+    Project: https://iab-rubric.org/deephy-database
+  key: narayan2022deephy
+- type: conference
+  year: 2022
+  title: 'DeSI: Deepfake Source Identifier for Social Media'
+  authors: K. Narayan, H. Agarwal, S. Mittal, K. Thakral, S. Kundu, M. Vatsa, R. Singh
+  venue: IEEE/CVF CVPR Workshops
+  links:
+    Paper: https://openaccess.thecvf.com/content/CVPR2022W/FaDE-TCV/html/Narayan_DeSI_Deepfake_Source_Identifier_for_Social_Media_CVPRW_2022_paper.html
+  key: narayan2022desi
+- type: conference
+  year: 2021
+  title: 'AECNet: Attentive EfficientNet for Crowd Counting'
+  authors: M. Dosi, K. Thakral, S. Mittal, M. Vatsa, R. Singh
+  venue: IEEE Conference on Automatic Face and Gesture Recognition (FG)
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/9666790
+  key: dosi2021aecnet
+- type: conference
+  year: 2019
+  title: Authorship Clustering using TF-IDF weighted Word-Embeddings
+  authors: L. Agarwal*, K. Thakral*, G. Bhatt, A. Mittal
+  venue: Forum for Information Retrieval Evaluation (FIRE), Oral
+  links:
+    Paper: https://dl.acm.org/doi/abs/10.1145/3368567.3368572
+  key: agarwal2019authorship
+- type: conference
+  year: 2019
+  title: Pneumonia Detection Using CNN-based Feature Extraction
+  authors: D. Varshni, K. Thakral, L. Agarwal, R. Nijhawan, A. Mittal
+  venue: IEEE ICECCT, Oral
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/8869364
+  key: varshni2019pneumonia
+- type: journal
+  year: 2025
+  title: 'DIVINE: Diverse-Inconspicuous Feature Learning to Mitigate Abridge Learning'
+  authors: S. Chhabra, K. Thakral, S. Mittal, M. Vatsa, R. Singh
+  venue: Transactions on Machine Learning Research (TMLR)
+  links:
+    Paper: https://openreview.net/pdf?id=8NGKGTAD6F
+  key: chhabra2025divine
+- type: journal
+  year: 2025
+  title: 'PrIdentity: Generalizable Privacy Preserving Adversarial Perturbations for Anonymizing Facial Identity'
+  authors: S. Chhabra, K. Thakral, M. Vatsa, R. Singh
+  venue: IEEE Transactions on Biometrics, Behavior, and Identity Science (T-BIOM)
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/11218876
+  key: chhabra2025pridentity
+- type: journal
+  year: 2025
+  title: 'S²C²IL: Self-Supervised Curriculum-based Class Incremental Learning'
+  authors: K. Thakral, S. Mittal, U. Uppal, B. Giddwani, M. Vatsa, R. Singh
+  venue: Scientific Reports
+  links:
+    Preprint: https://assets-eu.researchsquare.com/files/rs-6166408/v1_covered_e64b56c3-b728-4934-ab06-30570ca29866.pdf
+    Code: https://github.com/IAB-IITJ/S2C2IL
+  key: thakral2025scil
+- type: journal
+  year: 2024
+  title: On Responsible Machine Learning Datasets Emphasizing Fairness, Privacy and Regulatory Norms with Examples in Biometrics and Healthcare
+  authors: S. Mittal, K. Thakral, R. Singh, M. Vatsa, T. Glaser, C. Canton Ferrer, T. Hassner
+  venue: Nature Machine Intelligence, 6(8), 936-949
+  links:
+    Paper: https://www.nature.com/articles/s42256-024-00874-y
+    Media: https://cio.economictimes.indiatimes.com/news/artificial-intelligence/responsible-ai-researchers-put-forth-framework-to-assess-datasets-responsibility-in-project/115403460
+  summary: A way to assess how responsible machine learning datasets are on fairness, privacy and regulation, with examples from biometrics and healthcare.
+  featured: true
+  key: mittal2024on
+- type: journal
+  year: 2024
+  title: 'DeePhyNet: Towards Detecting Phylogeny in Deepfakes'
+  authors: K. Thakral, H. Agarwal, K. Narayan, S. Mittal, M. Vatsa, R. Singh
+  venue: IEEE Transactions on Biometrics, Behavior, and Identity Science (T-BIOM)
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/10737137
+  key: thakral2024deephynet
+- type: journal
+  year: 2023
+  title: Low-Quality Deepfake Detection via Unseen Artifacts
+  authors: S. Chhabra, K. Thakral, S. Mittal, M. Vatsa, R. Singh
+  venue: IEEE Transactions on Artificial Intelligence
+  links:
+    Paper: https://ieeexplore.ieee.org/abstract/document/10197527
+  key: chhabra2023lowquality
+- type: journal
+  year: 2022
+  title: Multi-Task Driven Explainable Diagnosis of COVID-19 using Chest X-ray Images
+  authors: A. Malhotra, S. Mittal, P. Majumdar, S. Chhabra, K. Thakral, M. Vatsa, R. Singh, S. Chaudhury, A. Agrawal
+  venue: Pattern Recognition, 122, 108243
+  links:
+    Paper: https://www.sciencedirect.com/science/article/pii/S0031320321004246
+    Media: https://economictimes.indiatimes.com/news/science/iit-jodhpur-researchers-develop-covid-19-diagnosis-technique-using-chest-x-ray-images/articleshow/89179373.cms
+  key: malhotra2022multitask
+- type: journal
+  year: 2022
+  title: A Novel Abnormality Annotation Database for COVID-19 Affected Frontal Lung X-rays
+  authors: S. Mittal, V. K. Venugopal, V. K. Agarwal, M. Malhotra, J. S. Chatha, S. Kapur, A. Gupta, V. Batra, P. Majumdar, A. Malhotra, K. Thakral, S. Chhabra, M. Vatsa, R. Singh, S. Chaudhury
+  venue: PLOS ONE, 17(10), e0271931
+  links:
+    Paper: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0271931
+  key: mittal2022a
+- type: preprint
+  year: 2025
+  title: Continual Unlearning for Foundational Text-to-Image Models without Generalization Erosion
+  authors: K. Thakral, T. Glaser, T. Hassner, M. Vatsa, R. Singh
+  venue: Under review at IEEE Transactions on Pattern Analysis and Machine Intelligence (major revision submitted); arXiv:2503.13769
+  links:
+    Preprint: https://arxiv.org/abs/2503.13769
+    Project: https://www.iab-rubric.org/unlearning-continual-unlearning
+    Code: https://github.com/IAB-IITJ/Continual-Unlearning
+  key: thakral2025continual
